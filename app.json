@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "vibefolio",
+    "slug": "vibefolio-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "vibefolio",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F7F8FA",
+    "ios": {
+      "bundleIdentifier": "com.yepmdg.vibefolio",
+      "supportsTablet": false,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.yepmdg.vibefolio",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "permissions": [],
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFFFFF",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 160
+        }
+      ],
+      "llama.rn"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
